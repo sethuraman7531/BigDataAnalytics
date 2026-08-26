@@ -1,0 +1,11 @@
+Profile_ID,Age,Gender,Education,Income,Location,Religion,Match
+101,25,Female,Graduate,40000,Chennai,Hindu,Yes
+102,30,Female,Postgraduate,60000,Bangalore,Hindu,No
+103,28,Male,Graduate,45000,Chennai,Christian,Yes
+104,26,Female,Graduate,42000,Chennai,Hindu,Yes
+105,29,Male,Postgraduate,50000,Bangalore,Hindu,No
+106,27,Male,Graduate,48000,Chennai,Christian,Yes
+107,24,Female,Graduate,38000,Bangalore,Hindu,Yes
+108,31,Male,Postgraduate,70000,Chennai,Hindu,No
+109,26,Female,Graduate,44000,Chennai,Christian,Yes
+110,28,Male,Graduate,52000,Bangalore,Hindu,No
